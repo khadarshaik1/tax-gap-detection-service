@@ -1,0 +1,8 @@
+target/
+*.class
+.metadata/
+.settings/
+.project
+.classpath
+.factorypath
+.sonarlint/

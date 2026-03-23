@@ -1,0 +1,38 @@
+[
+  {
+    "transactionId": "TXN-001",
+    "date": "2024-03-23",
+    "customerId": "CUST-101",
+    "amount": 15000,
+    "taxRate": 0.18,
+    "reportedTax": 2500,
+    "transactionType": "SALE"
+  },
+  {
+    "transactionId": "TXN-002",
+    "date": "2024-03-23",
+    "customerId": "CUST-102",
+    "amount": 500,
+    "taxRate": 0.05,
+    "reportedTax": 25,
+    "transactionType": "SALE"
+  },
+  {
+    "transactionId": "TXN-003",
+    "date": "2024-03-23",
+    "customerId": "CUST-101",
+    "amount": 12000,
+    "taxRate": 0.12,
+    "reportedTax": 1000,
+    "transactionType": "SALE"
+  },
+  {
+    "transactionId": "TXN-004",
+    "date": "2024-03-24",
+    "customerId": "CUST-101",
+    "amount": -5000,
+    "taxRate": 0.18,
+    "reportedTax": -900,
+    "transactionType": "REFUND"
+  }
+]
